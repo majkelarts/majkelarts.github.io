@@ -1,0 +1,7 @@
+# editor / tooling
+.zcode/
+
+# windows junk
+Thumbs.db
+desktop.ini
+.DS_Store
